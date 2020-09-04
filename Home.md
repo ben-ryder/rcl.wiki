@@ -6,4 +6,4 @@ In the future I plan to update this wiki with a command reference etc, but right
 
 ## Contents:
 - [Project Links](https://github.com/Ben-Ryder/rcl/wiki/Project-Links)
-- [Repository Style Guide]()
+- [Repository Style Guide](https://github.com/Ben-Ryder/rcl/wiki/Repository-Style-Guide)
