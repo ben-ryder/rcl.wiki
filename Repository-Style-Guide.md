@@ -1,3 +1,6 @@
+***
+This Style Guide is currently still in draft. 
+***
 # Repository Style Guide
 This is a rough "style guide" on how git & GitHub should be used on this project.
 
